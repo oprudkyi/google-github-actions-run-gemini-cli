@@ -1,3 +1,7 @@
+# Fork of `run-gemini-cli` GitHub Action
+
+Added optional new parameter `gemini_cli_package` and variable `GEMINI_CLI_PACKAGE` [pull request](https://github.com/google-github-actions/run-gemini-cli/pull/488)
+
 # run-gemini-cli
 
 ## Overview
